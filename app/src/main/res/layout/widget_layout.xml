@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="6dp"
+    android:background="@drawable/widget_bg_selector">
+
+    <TextView
+        android:id="@+id/widget_hour_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textColor="#ffd700"
+        android:textSize="17sp"
+        android:maxLines="2"
+        android:ellipsize="none"
+        android:textDirection="rtl"
+        android:textAlignment="center" />
+
+    <TextView
+        android:id="@+id/widget_minute_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textColor="#ffd700"
+        android:textSize="13sp"
+        android:maxLines="3"
+        android:ellipsize="none"
+        android:textDirection="rtl"
+        android:textAlignment="center" />
+
+    <TextView
+        android:id="@+id/widget_date_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textColor="#80FFD700"
+        android:textSize="10sp"
+        android:maxLines="1"
+        android:textDirection="rtl"
+        android:textAlignment="center" />
+
+</LinearLayout>
